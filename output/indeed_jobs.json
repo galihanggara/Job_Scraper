@@ -1,7 +1,45 @@
 {
-  "scraped_at": "2026-11-29 23:10 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-11-30 23:10 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Motura Group",
+      "title": "Environmental/Engineering Advisor - (Phase I/Phase II/PCA)",
+      "location": "Remote, USA",
+      "url": "https://www.indeed.com/viewjob?jk=215625497d178206",
+      "direct_url": "",
+      "company_url": "",
+      "date_posted": "2026-11-30",
+      "description": "We are looking for an experienced Strategic Advisor specializing in Environmental Due Diligence (Phase I ESA and PCA) to help steer the development of Inspectli’s AI-powered software platform. In this fractional advisory role, you will not be performing site visits, conducting fieldwork, or authoring reports. Instead, you will serve as the domain expert connecting real-world environmental practice with our engineering team. Your feedback and industry insight will directly determine how our models extract records, maintain strict regulatory compliance, and satisfy the risk requirements of institutional lenders and top engineering firms.\n\nResponsibilities\n\n* Critically evaluate and stress-test AI-generated Phase I ESA and PCA draft deliverables to verify accuracy, depth, and adherence to professional standards.\n* Guide software engineers through the operational nuances of ASTM E1527 and E2018 guidelines, flagging edge cases and data extraction pitfalls across historical sources (e.g., EDR reports, city directories, aerials).\n* Offer first-hand insight into the institutional lender mindset, outlining the primary risk factors, red flags, and liability concerns credit risk officers scrutinize.\n* Help shape our product roadmap by pinpointing key operational bottlenecks, repetitive friction points, and manual overhead in conventional report generation.\n* Partner with technical product managers and engineers to translate complex environmental assessment concepts into clear, functional software requirements.\n\nRequirements\n\n* **Experience:** 7 to 10+ years of hands-on professional experience managing, executing, or technically reviewing Phase I ESAs and PCAs.\n* **Domain Expertise:** Comprehensive command of ASTM E1527 and E2018 standards, historical records analysis, and environmental liability assessment.\n* **Tech-Curious:** Software engineering or GIS/AutoCAD skills are not required, but you should possess a genuine curiosity about AI, automation, and modern technical workflows transforming the built environment.\n* **Communication:** Strong cross-disciplinary communication skills, with the ability to articulate technical environmental science concepts clearly to software developers in a remote setup.\n* **Background:** Prior or current experience as a Principal Environmental Consultant, Senior Reviewer, Bank Environmental Risk Officer, or Innovation/Digital Transformation Lead within an environmental firm.\n\nCompensation & Role Structure\n\nPlease Note: This is an agile, early-stage advisory position compensated through equity/commission rather than a salaried W-2 role. It involves a light, flexible time commitment and is ideal for an accomplished industry professional seeking a high-leverage strategic advisory role alongside their ongoing commitments.\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: Remote\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: Remote\n\nPay: $100.00 - $113.00 per hour\n\nExpected hours: 3.0 per week\n\nWork Location: Remote",
+      "salary": "$100–$113/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "parttime, contract",
+      "is_remote": false,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Motura Group",
+      "title": "Environmental/Engineering Advisor - (Phase I/Phase II/PCA)",
+      "location": "Remote, USA",
+      "url": "https://www.indeed.com/viewjob?jk=215625497d178206",
+      "direct_url": "",
+      "company_url": "",
+      "date_posted": "2026-11-30",
+      "description": "We are looking for an experienced Strategic Advisor specializing in Environmental Due Diligence (Phase I ESA and PCA) to help steer the development of Inspectli’s AI-powered software platform. In this fractional advisory role, you will not be performing site visits, conducting fieldwork, or authoring reports. Instead, you will serve as the domain expert connecting real-world environmental practice with our engineering team. Your feedback and industry insight will directly determine how our models extract records, maintain strict regulatory compliance, and satisfy the risk requirements of institutional lenders and top engineering firms.\n\nResponsibilities\n\n* Critically evaluate and stress-test AI-generated Phase I ESA and PCA draft deliverables to verify accuracy, depth, and adherence to professional standards.\n* Guide software engineers through the operational nuances of ASTM E1527 and E2018 guidelines, flagging edge cases and data extraction pitfalls across historical sources (e.g., EDR reports, city directories, aerials).\n* Offer first-hand insight into the institutional lender mindset, outlining the primary risk factors, red flags, and liability concerns credit risk officers scrutinize.\n* Help shape our product roadmap by pinpointing key operational bottlenecks, repetitive friction points, and manual overhead in conventional report generation.\n* Partner with technical product managers and engineers to translate complex environmental assessment concepts into clear, functional software requirements.\n\nRequirements\n\n* **Experience:** 7 to 10+ years of hands-on professional experience managing, executing, or technically reviewing Phase I ESAs and PCAs.\n* **Domain Expertise:** Comprehensive command of ASTM E1527 and E2018 standards, historical records analysis, and environmental liability assessment.\n* **Tech-Curious:** Software engineering or GIS/AutoCAD skills are not required, but you should possess a genuine curiosity about AI, automation, and modern technical workflows transforming the built environment.\n* **Communication:** Strong cross-disciplinary communication skills, with the ability to articulate technical environmental science concepts clearly to software developers in a remote setup.\n* **Background:** Prior or current experience as a Principal Environmental Consultant, Senior Reviewer, Bank Environmental Risk Officer, or Innovation/Digital Transformation Lead within an environmental firm.\n\nCompensation & Role Structure\n\nPlease Note: This is an agile, early-stage advisory position compensated through equity/commission rather than a salaried W-2 role. It involves a light, flexible time commitment and is ideal for an accomplished industry professional seeking a high-leverage strategic advisory role alongside their ongoing commitments.\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: Remote\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: Remote\n\nPay: $100.00 - $113.00 per hour\n\nExpected hours: 3.0 per week\n\nWork Location: Remote",
+      "salary": "$100–$113/hr",
+      "salary_source": "direct_data",
+      "salary_currency": "USD",
+      "job_type": "parttime, contract",
+      "is_remote": false,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
