@@ -1,20 +1,16 @@
 # 🟦 Indeed — Galih Anggara — GIS / Geospatial / Remote Sensing / Web-GIS Roles
-*Last updated: 2026-12-09 23:56 UTC*
+*Last updated: 2026-12-10 23:10 UTC*
 
-**3 new role(s)** since last run · 3 total in last 24h
+**2 new role(s)** since last run · 2 total in last 24h
 
-### [Geospatial Analyst](https://www.indeed.com/viewjob?jk=98d6b42f98255851) — ARDENT
-- 📍 **Location:** Washington, DC, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Engineering Manager, Machine Learning – LiDAR Perception](https://www.indeed.com/viewjob?jk=566c6eead6cc7a53) — TORC Robotics
-- 📍 **Location:** Ann Arbor, MI, USA
+### [GIS Manager](https://www.indeed.com/viewjob?jk=84bd81cd3d40d2a3) — Stimulus Technologies
+- 📍 **Location:** Las Vegas, NV, USA
+- 💰 **Salary:** $120k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-10
 
-### [Geospatial Application Developer](https://www.indeed.com/viewjob?jk=d1bc8c8f1338c433) — ARDENT
-- 📍 **Location:** Washington, DC, USA
+### [Drone Technical Specialist](https://www.indeed.com/viewjob?jk=812712f7412a43b1) — United Nations Office for Project Services
+- 📍 **Location:** Remote, USA
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-10
